@@ -186,6 +186,7 @@ Plug 'mattn/emmet-vim'
 
 " for YAML
 Plug 'https://github.com/Yggdroot/indentLine'
+Plug 'towolf/vim-helm'
 
 " for CSV
 Plug 'https://github.com/mechatroner/rainbow_csv'
