@@ -103,6 +103,12 @@ source $ZSH/oh-my-zsh.sh
 # alias zshconfig="mate ~/.zshrc"
 # alias ohmyzsh="mate ~/.oh-my-zsh"
 
+# Add custom completion scripts directory to fpath
+fpath=(~/.zfunc $fpath)
+
+# Initialize Zsh completion system
+autoload -Uz compinit && compinit
+
 # custom PROMPT
 autoload -Uz vcs_info
 precmd() { vcs_info }
@@ -172,6 +178,8 @@ alias chromium='chromium --disable-gpu'
 alias timer20='~/.scripts/timer.sh 20 ~/Music/'
 alias obsidian='~/bin/Obsidian-1.12.7.AppImage'
 alias k='kubectl'
+alias copy='wl-copy <'
+alias h='hermes-otp'
 
 # opencode
 export PATH=/home/zero/.opencode/bin:$PATH
