@@ -25,6 +25,11 @@ set encoding=utf-8
 set noswapfile
 set incsearch
 set guicursor=
+
+" auto refresh
+set autoread
+autocmd FocusGained,BufEnter,CursorHold * if mode() != 'c' | checktime | endif
+
 " enable folding
 "set foldmethod=syntax
 autocmd FileType rust setlocal foldmethod=syntax
@@ -175,6 +180,9 @@ function! CheckBackspace() abort
   let col = col('.') - 1
   return !col || getline('.')[col - 1]  =~# '\s'
 endfunction
+
+" Enable Asynchronous Completion Mode
+let g:lsp_async_completion = 1
 
 call plug#begin()
 
