@@ -11,6 +11,10 @@ export MOZ_ENABLE_WAYLAND=1
 export SDL_VIDEODRIVER=wayland
 export QT_QPA_PLATFORM=wayland
 
+# Scale LibreOffice interface
+export SAL_USE_VCLPLUGIN=gtk3
+export GDK_DPI_SCALE=1.4
+
 # scale: should be handled by sway config output * scale 1.x
 
 # GNOME keyring
