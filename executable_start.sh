@@ -13,7 +13,7 @@ export QT_QPA_PLATFORM=wayland
 
 # Scale LibreOffice interface
 export SAL_USE_VCLPLUGIN=gtk3
-export GDK_DPI_SCALE=1.4
+export GDK_DPI_SCALE=1.2
 
 # scale: should be handled by sway config output * scale 1.x
 
